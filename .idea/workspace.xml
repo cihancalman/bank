@@ -4,21 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a7b9b752-eaf6-4072-bc49-1dc0426e31a2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/exception/AccountFrozenException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/exception/AccountNotFoundException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/exception/BankException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/exception/CustomerNotFoundException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/exception/DuplicateCustomerException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/exception/InsufficientFundsException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/exception/InterestAlreadyAppliedException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/exception/InvalidAmountException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/exception/SameAccountTransferException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/exception/WithdrawalLimitExceededException.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+    <list default="true" id="a7b9b752-eaf6-4072-bc49-1dc0426e31a2" name="Changes" comment="add BankException base class and domain spesific exceptions">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/model/AccountStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/model/Customer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/model/Transaction.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/model/TransactionType.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/cihancalman/Main.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,7 +19,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Enum" />
         <option value="Class" />
+        <option value="Record" />
       </list>
     </option>
   </component>
@@ -85,8 +78,17 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796138354469</updated>
-      <workItem from="1796138355492" duration="1150000" />
+      <workItem from="1796138355492" duration="1489000" />
     </task>
+    <task id="LOCAL-00001" summary="add BankException base class and domain spesific exceptions">
+      <option name="closed" value="true" />
+      <created>1796139626472</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796139626472</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -102,5 +104,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add BankException base class and domain spesific exceptions" />
+    <option name="LAST_COMMIT_MESSAGE" value="add BankException base class and domain spesific exceptions" />
   </component>
 </project>
