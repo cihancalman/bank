@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a7b9b752-eaf6-4072-bc49-1dc0426e31a2" name="Changes" comment="add customer, transaction record and domain enums">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/account/Account.java" afterDir="false" />
+    <list default="true" id="a7b9b752-eaf6-4072-bc49-1dc0426e31a2" name="Changes" comment="Add abstract Account with template method for withdrawals">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/account/CheckingAccount.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/account/SavingsAccount.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -75,7 +76,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796138354469</updated>
-      <workItem from="1796138355492" duration="2289000" />
+      <workItem from="1796138355492" duration="2431000" />
     </task>
     <task id="LOCAL-00001" summary="add BankException base class and domain spesific exceptions">
       <option name="closed" value="true" />
@@ -93,7 +94,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796139945695</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Add abstract Account with template method for withdrawals">
+      <option name="closed" value="true" />
+      <created>1796140876885</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796140876885</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -113,6 +122,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="add BankException base class and domain spesific exceptions" />
     <MESSAGE value="add customer, transaction record and domain enums" />
-    <option name="LAST_COMMIT_MESSAGE" value="add customer, transaction record and domain enums" />
+    <MESSAGE value="Add abstract Account with template method for withdrawals" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add abstract Account with template method for withdrawals" />
   </component>
 </project>
