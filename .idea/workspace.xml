@@ -4,15 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a7b9b752-eaf6-4072-bc49-1dc0426e31a2" name="Changes" comment="Add InterestPolicy strategy with checking and savings implementations">
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/account/AccountInterestTest.java" afterDir="false" />
+    <list default="true" id="a7b9b752-eaf6-4072-bc49-1dc0426e31a2" name="Changes" comment="Apply monthly interest to accounts via injected InterestPolicy">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/exception/InvalidAccountTypeException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/factory/AccountFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/factory/AccountNumberGenerator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/factory/SequentialAccountNumberGenerator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/model/AccountType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/factory/AccountFactoryTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/factory/SequentialAccountNumberGeneratorTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/account/Account.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/account/Account.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/account/CheckingAccount.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/account/CheckingAccount.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/account/SavingsAccount.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/account/SavingsAccount.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/account/AccountTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/account/AccountTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/account/CheckingAccountTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/account/CheckingAccountTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/account/SavingsAccountTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/account/SavingsAccountTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,8 +22,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Enum" />
         <option value="Record" />
+        <option value="Enum" />
+        <option value="Exception" />
         <option value="Class" />
       </list>
     </option>
@@ -115,7 +116,7 @@
       <option name="presentableId" value="Default" />
       <updated>1796138354469</updated>
       <workItem from="1796138355492" duration="2500000" />
-      <workItem from="1796320676407" duration="1639000" />
+      <workItem from="1796320676407" duration="2401000" />
     </task>
     <task id="LOCAL-00001" summary="add BankException base class and domain spesific exceptions">
       <option name="closed" value="true" />
@@ -165,7 +166,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796321483881</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Apply monthly interest to accounts via injected InterestPolicy">
+      <option name="closed" value="true" />
+      <created>1796322399532</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796322399532</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -189,6 +198,7 @@
     <MESSAGE value="Add CheckingAccount with overdraft and SavingsAccount with monthly limit" />
     <MESSAGE value="Add unit tests for Account, CheckingAccount and SavingsAccount" />
     <MESSAGE value="Add InterestPolicy strategy with checking and savings implementations" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add InterestPolicy strategy with checking and savings implementations" />
+    <MESSAGE value="Apply monthly interest to accounts via injected InterestPolicy" />
+    <option name="LAST_COMMIT_MESSAGE" value="Apply monthly interest to accounts via injected InterestPolicy" />
   </component>
 </project>
