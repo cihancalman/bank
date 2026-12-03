@@ -4,10 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a7b9b752-eaf6-4072-bc49-1dc0426e31a2" name="Changes" comment="Add CheckingAccount with overdraft and SavingsAccount with monthly limit">
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/account/AccountTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/account/CheckingAccountTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/account/SavingsAccountTest.java" afterDir="false" />
+    <list default="true" id="a7b9b752-eaf6-4072-bc49-1dc0426e31a2" name="Changes" comment="Add unit tests for Account, CheckingAccount and SavingsAccount">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/interest/CheckingInterestPolicy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/interest/InterestPolicy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/interest/SavingsInterestPolicy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/interest/InterestPolicyTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -48,20 +49,21 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.All in bank.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
-  <component name="RunManager">
+}]]></component>
+  <component name="RunManager" selected="JUnit.InterestPolicyTest">
     <configuration name="All in bank" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="bank" />
       <option name="PACKAGE_NAME" value="" />
@@ -70,8 +72,24 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="InterestPolicyTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="bank" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.cihancalman.bank.interest.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.cihancalman.bank.interest" />
+      <option name="MAIN_CLASS_NAME" value="com.cihancalman.bank.interest.InterestPolicyTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.InterestPolicyTest" />
         <item itemvalue="JUnit.All in bank" />
       </list>
     </recent_temporary>
@@ -93,7 +111,7 @@
       <option name="presentableId" value="Default" />
       <updated>1796138354469</updated>
       <workItem from="1796138355492" duration="2500000" />
-      <workItem from="1796320676407" duration="244000" />
+      <workItem from="1796320676407" duration="769000" />
     </task>
     <task id="LOCAL-00001" summary="add BankException base class and domain spesific exceptions">
       <option name="closed" value="true" />
@@ -127,7 +145,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796140989315</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Add unit tests for Account, CheckingAccount and SavingsAccount">
+      <option name="closed" value="true" />
+      <created>1796320974056</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796320974056</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -149,6 +175,7 @@
     <MESSAGE value="add customer, transaction record and domain enums" />
     <MESSAGE value="Add abstract Account with template method for withdrawals" />
     <MESSAGE value="Add CheckingAccount with overdraft and SavingsAccount with monthly limit" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add CheckingAccount with overdraft and SavingsAccount with monthly limit" />
+    <MESSAGE value="Add unit tests for Account, CheckingAccount and SavingsAccount" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add unit tests for Account, CheckingAccount and SavingsAccount" />
   </component>
 </project>
