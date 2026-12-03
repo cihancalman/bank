@@ -4,9 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a7b9b752-eaf6-4072-bc49-1dc0426e31a2" name="Changes" comment="Add abstract Account with template method for withdrawals">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/account/CheckingAccount.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/account/SavingsAccount.java" afterDir="false" />
+    <list default="true" id="a7b9b752-eaf6-4072-bc49-1dc0426e31a2" name="Changes" comment="Add CheckingAccount with overdraft and SavingsAccount with monthly limit">
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/account/AccountTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/account/CheckingAccountTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/account/SavingsAccountTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -26,40 +27,55 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "cihancalman"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;cihancalman&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/cihancalman/bank.git",
-    "accountId": "d4e9684c-a24e-4595-92ee-6a4553c37329"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/cihancalman/bank.git&quot;,
+    &quot;accountId&quot;: &quot;d4e9684c-a24e-4595-92ee-6a4553c37329&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 2
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
   <component name="ProjectId" id="3MsTcADIj2FyDJQKV0qxKlzGpnE" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
+  <component name="RunManager">
+    <configuration name="All in bank" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="bank" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.All in bank" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -76,7 +92,8 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796138354469</updated>
-      <workItem from="1796138355492" duration="2431000" />
+      <workItem from="1796138355492" duration="2500000" />
+      <workItem from="1796320676407" duration="244000" />
     </task>
     <task id="LOCAL-00001" summary="add BankException base class and domain spesific exceptions">
       <option name="closed" value="true" />
@@ -102,7 +119,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796140876885</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Add CheckingAccount with overdraft and SavingsAccount with monthly limit">
+      <option name="closed" value="true" />
+      <created>1796140989314</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796140989315</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -123,6 +148,7 @@
     <MESSAGE value="add BankException base class and domain spesific exceptions" />
     <MESSAGE value="add customer, transaction record and domain enums" />
     <MESSAGE value="Add abstract Account with template method for withdrawals" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add abstract Account with template method for withdrawals" />
+    <MESSAGE value="Add CheckingAccount with overdraft and SavingsAccount with monthly limit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add CheckingAccount with overdraft and SavingsAccount with monthly limit" />
   </component>
 </project>
