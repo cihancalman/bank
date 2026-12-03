@@ -2,6 +2,7 @@ package com.cihancalman.bank.account;
 
 import com.cihancalman.bank.exception.InsufficientFundsException;
 import com.cihancalman.bank.exception.WithdrawalLimitExceededException;
+import com.cihancalman.bank.interest.SavingsInterestPolicy;
 import com.cihancalman.bank.model.Customer;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -23,7 +24,8 @@ class SavingsAccountTest {
     @BeforeEach
     void setUp() {
         Customer owner = new Customer("C1", "Cihan Çalman");
-        account = new SavingsAccount("TR002", owner);
+        account = new SavingsAccount("TR002", owner,
+                new SavingsInterestPolicy(new BigDecimal("0.03")));
         account.deposit(new BigDecimal("1000"), DEC_1);
     }
 

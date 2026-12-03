@@ -2,6 +2,7 @@ package com.cihancalman.bank.account;
 
 import com.cihancalman.bank.exception.AccountFrozenException;
 import com.cihancalman.bank.exception.InvalidAmountException;
+import com.cihancalman.bank.interest.CheckingInterestPolicy;
 import com.cihancalman.bank.model.Customer;
 import com.cihancalman.bank.model.Transaction;
 import com.cihancalman.bank.model.TransactionType;
@@ -23,7 +24,8 @@ class AccountTest {
     @BeforeEach
     void setUp() {
         Customer owner = new Customer("C1", "Cihan Çalman");
-        account = new CheckingAccount("TR001", owner, BigDecimal.ZERO);
+        account = new CheckingAccount("TR001", owner, BigDecimal.ZERO,
+                new CheckingInterestPolicy(new BigDecimal("0.001")));
     }
 
     private static void assertAmount(String expected, BigDecimal actual) {
@@ -83,7 +85,7 @@ class AccountTest {
                 () -> account.withdraw(BigDecimal.ZERO, DAY));
     }
 
-    //helpers
+
 
     @Test
     void receiveTransferIncreasesBalanceAndRecordsTransferIn() {
@@ -100,7 +102,7 @@ class AccountTest {
         assertEquals(TransactionType.TRANSFER_OUT, account.getTransactions().get(1).type());
     }
 
-    // freeze
+
 
     @Test
     void freezeMarksAccountAsFrozen() {
@@ -129,7 +131,7 @@ class AccountTest {
                 () -> account.withdraw(new BigDecimal("10"), DAY));
     }
 
-    // gecmis
+
 
     @Test
     void transactionHistoryCannotBeModifiedFromOutside() {

@@ -1,6 +1,7 @@
 package com.cihancalman.bank.account;
 
 import com.cihancalman.bank.exception.InsufficientFundsException;
+import com.cihancalman.bank.interest.CheckingInterestPolicy;
 import com.cihancalman.bank.model.Customer;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -18,7 +19,8 @@ class CheckingAccountTest {
     @BeforeEach
     void setUp() {
         Customer owner = new Customer("C1", "Cihan Çalman");
-        account = new CheckingAccount("TR001", owner, new BigDecimal("500"));
+        account = new CheckingAccount("TR001", owner, new BigDecimal("500"),
+                new CheckingInterestPolicy(new BigDecimal("0.001")));
         account.deposit(new BigDecimal("1000"), DAY);
     }
 

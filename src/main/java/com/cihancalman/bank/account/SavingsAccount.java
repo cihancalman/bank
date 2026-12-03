@@ -2,6 +2,7 @@ package com.cihancalman.bank.account;
 
 import com.cihancalman.bank.exception.InsufficientFundsException;
 import com.cihancalman.bank.exception.WithdrawalLimitExceededException;
+import com.cihancalman.bank.interest.InterestPolicy;
 import com.cihancalman.bank.model.Customer;
 import com.cihancalman.bank.model.TransactionType;
 
@@ -14,8 +15,8 @@ public class SavingsAccount extends Account {
 
     public static final int MONTHLY_WITHDRAWAL_LIMIT = 3;
 
-    public SavingsAccount(String accountNumber, Customer owner) {
-        super(accountNumber, owner);
+    public SavingsAccount(String accountNumber, Customer owner, InterestPolicy interestPolicy) {
+        super(accountNumber, owner, interestPolicy);
     }
 
     @Override

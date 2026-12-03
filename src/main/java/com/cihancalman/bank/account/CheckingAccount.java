@@ -6,13 +6,15 @@ import com.cihancalman.bank.model.Customer;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
+import com.cihancalman.bank.interest.InterestPolicy;
 
 public class CheckingAccount extends Account {
 
     private final BigDecimal overdraftLimit;
 
-    public CheckingAccount(String accountNumber, Customer owner, BigDecimal overdraftLimit) {
-        super(accountNumber, owner);
+    public CheckingAccount(String accountNumber, Customer owner,
+                           BigDecimal overdraftLimit, InterestPolicy interestPolicy) {
+        super(accountNumber, owner, interestPolicy);
         this.overdraftLimit = overdraftLimit;
     }
 

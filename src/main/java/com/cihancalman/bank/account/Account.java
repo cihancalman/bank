@@ -12,7 +12,9 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
-
+import com.cihancalman.bank.exception.InterestAlreadyAppliedException;
+import com.cihancalman.bank.interest.InterestPolicy;
+import java.time.YearMonth;
 public abstract class Account {
 
     private final String accountNumber;
@@ -21,10 +23,33 @@ public abstract class Account {
     private AccountStatus status = AccountStatus.ACTIVE;
     private final List<Transaction> transactions = new ArrayList<>();
 
-    protected Account(String accountNumber, Customer owner) {
+
+
+    private final InterestPolicy interestPolicy;
+    private YearMonth lastInterestMonth;
+
+    protected Account(String accountNumber, Customer owner, InterestPolicy interestPolicy) {
         this.accountNumber = accountNumber;
         this.owner = owner;
+        this.interestPolicy = interestPolicy;
     }
+
+
+
+
+    public void applyMonthlyInterest(LocalDate date) {
+        ensureActive();
+        YearMonth month = YearMonth.from(date);
+        if (month.equals(lastInterestMonth)) {
+            throw new InterestAlreadyAppliedException(accountNumber, month);
+        }
+        BigDecimal interest = interestPolicy.calculateMonthlyInterest(balance);
+        if (interest.signum() > 0) {
+            credit(interest, date, TransactionType.INTEREST);
+        }
+        lastInterestMonth = month;
+    }
+
 
     public void deposit(BigDecimal amount, LocalDate date) {
         credit(amount, date, TransactionType.DEPOSIT);
