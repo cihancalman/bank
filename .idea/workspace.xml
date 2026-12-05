@@ -4,15 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a7b9b752-eaf6-4072-bc49-1dc0426e31a2" name="Changes" comment="Add AccountFactory with injectable account number generator">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/repository/AccountRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/repository/CustomerRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/repository/InMemoryAccountRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cihancalman/bank/repository/InMemoryCustomerRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/repository/InMemoryAccountRepositoryTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/cihancalman/bank/repository/InMemoryCustomerRepositoryTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="a7b9b752-eaf6-4072-bc49-1dc0426e31a2" name="Changes" comment="Add account and customer repositories with in-memory implementations" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -115,7 +107,7 @@
       <option name="presentableId" value="Default" />
       <updated>1796138354469</updated>
       <workItem from="1796138355492" duration="2500000" />
-      <workItem from="1796320676407" duration="2654000" />
+      <workItem from="1796320676407" duration="3289000" />
     </task>
     <task id="LOCAL-00001" summary="add BankException base class and domain spesific exceptions">
       <option name="closed" value="true" />
@@ -181,7 +173,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796323135679</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="Add account and customer repositories with in-memory implementations">
+      <option name="closed" value="true" />
+      <created>1796323395884</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796323395884</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -207,6 +207,7 @@
     <MESSAGE value="Add InterestPolicy strategy with checking and savings implementations" />
     <MESSAGE value="Apply monthly interest to accounts via injected InterestPolicy" />
     <MESSAGE value="Add AccountFactory with injectable account number generator" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add AccountFactory with injectable account number generator" />
+    <MESSAGE value="Add account and customer repositories with in-memory implementations" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add account and customer repositories with in-memory implementations" />
   </component>
 </project>
